@@ -1,0 +1,5 @@
+--ditto_status_writer-- (ws)
+
+python ditto_status_writer.py --preset 5s --repeats 10
+python ditto_status_writer.py --preset 2p5s --repeats 20
+python ditto_status_writer.py --preset 0p5s --repeats 100
